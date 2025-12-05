@@ -1,0 +1,13 @@
+.homePage-main{
+    overflow-x: hidden;
+}
+@media(max-width: 991px){
+ .homePage-main{
+    overflow-x: hidden;
+  }
+}
+@media(max-width: 600px){
+  .homePage-main{
+    overflow-x: hidden;
+  }
+}

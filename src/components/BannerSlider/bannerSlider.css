@@ -1,0 +1,264 @@
+
+@media(min-width: 1080px){
+.mainBanner-container{
+  overflow: hidden;
+  height: 650px; 
+  /* height added only for responsive css otherwise height not needed */
+}
+
+.boxred{
+  position: absolute;
+  height: 690px;
+  width: 780px;
+  display: flex;
+  justify-content: center;
+   margin-top: -440px;
+   margin-left: 200px;
+  /* background-color: #ffffff31; */
+  z-index: 20;
+    overflow: hidden;
+}
+.firstLine{
+  height: 900px;
+  width: 75px;
+  margin-right: -20px;
+  background-color: rgba(255, 255, 255, 0.11);
+  rotate: 52deg;
+  overflow: hidden;
+  z-index: 20px;
+}
+
+.boxblue{
+ height: 690px;
+  width: 750px;
+  margin-top: -310px;
+  display: flex;
+  justify-content: center;
+  /* background-color: #fff; */
+  z-index: 10;
+    overflow: hidden; 
+}
+.secondLine{
+  background-color:#198754;
+  height: 900px;
+  margin-right: -100px;
+  width: 70px;
+  rotate: 52deg;
+}
+
+.boxgreen{
+  position: absolute;
+   height: 750px;
+  width: 850px;
+  display: flex;
+  margin-top: -200px;
+  justify-content: center;
+  /* background-color: #ffffff46; */
+  z-index: 10;
+    overflow: hidden; 
+}
+.thirdLine{
+  background-color:#FEDB5C;
+  height: 1000px;
+  width: 80px;
+  rotate: 52deg;
+  margin-right: 65px;
+}
+
+.box-container{
+  display: flex;
+  justify-content: center;
+  /* top: -20px; */
+  margin-top: -30px;
+  margin-left: 280px;
+}
+
+.blackBg{
+  position: absolute;
+  background-color: #171717;
+  width: 1000px;
+  height: 1300px;
+  z-index: 10;
+  rotate: 40deg;
+  margin-top: -500px;
+  margin-left: -100px;
+}
+.mainBannerHead{
+  position: absolute;
+  z-index: 20;
+  margin: 30px 0;
+  padding-left: 33px;
+  top: 80px;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+.bannerHead{
+font-size: 16px;
+line-height: 16px;
+display: flex; 
+gap: 10px;
+align-items: center;
+color: #fff;
+}
+.empty-line{
+  width: 100px;
+  height: 2px;
+  /* background-color: #fff; */
+}
+.underLine{
+    width: 400px;
+  height: 3px;
+  /* display: flex;
+  justify-content: center; */
+  margin-left: 200px;
+  margin-top: -10px;
+}
+.mainBannerHead h2{
+font-weight: 600;
+font-size: 90px;
+line-height: 110px;
+margin-top: 12px;
+margin-bottom: 31px;
+color: #fff;
+}
+.bannerText{
+font-size: 18px;
+line-height: 28px;
+color: #fff;
+    transition: transform 1200ms ease, opacity 1200ms ease;
+    transform: translateX(-200px);
+}
+.mainImg{
+  position: absolute;
+  /* margin-top: 20px; */
+right: 550px;
+}
+.banner-btn{
+  font-size: 12px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+}
+@media (max-width: 1079px){
+    .mainBanner-container{
+    height: 85vh;
+    overflow: hidden;
+  }
+  .mainImg{
+    display: none;
+  }
+  .box-container{
+    display: none;
+  }
+  .bannerHead{
+font-size: 26px;
+line-height: 16px;
+color: #fff;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.empty-line{
+  width: 100px;
+  height: 2px;
+}
+.underLine{
+  display: none;
+}
+
+  .blackBg{
+     position: absolute;
+  background-color: #171717;
+  width: 1000px;
+  height: 1500px;
+  z-index: 10;
+  rotate: 25deg;
+  margin-top: -1000px;
+  margin-left: -500px;
+  }
+  .mainBannerHead{
+    margin: 20px;
+    margin-top: 100px;
+    z-index: 12;
+    position: relative;
+  }
+.banner-btn{
+  font-size: 12px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+  .mainBannerHead h2{
+    font-weight: 500;
+font-size: 75px;
+line-height: 90px;
+margin-top: 12px;
+margin-bottom: 31px;
+color: #fff;
+  }
+  .bannerText{
+    width: 300px;
+    font-size: 20px;
+    color: #ececec;
+  }
+}
+@media (max-width:600px){
+  .mainBanner-container{
+    height: 70vh;
+    overflow: hidden;
+  }
+  .mainBannerHead{
+    margin: 20px;
+    margin-top: 100px;
+    z-index: 12;
+    position: absolute;
+  }
+  .mainImg{
+    display: none;
+  }
+   .box-container{
+    display: none;
+  }
+  .banner-btn{
+  font-size: 12px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+  .blackBg{
+     position: absolute;
+  background-color: #171717;
+  width: 1000px;
+  height: 1300px;
+  z-index: 10;
+  /* rotate: 25deg; */
+  margin-top: -500px;
+  margin-left: -700px;
+  }
+  .bannerHead{
+font-size: 16px;
+line-height: 16px;
+color: #fff;
+}
+.underLine{
+  display: none;
+}
+  .mainBannerHead h2{
+    border: none;
+    font-weight: 500;
+font-size: 35px;
+line-height: 50px;
+margin-top: 12px;
+margin-bottom: 31px;
+color: #fff;
+  }
+  .bannerText{
+    width: 300px;
+    color: #ececec;
+  }
+}

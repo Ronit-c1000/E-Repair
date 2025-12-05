@@ -1,0 +1,104 @@
+.navbar3-right {
+  padding-right: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+.navbar3-right > span {
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+/* Style the social icon list */
+.social-icon {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style each icon container */
+.social-icon li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #7a797931;
+  /* border: 2px solid #ccc; */
+  border-radius: 50%;
+  color: #171717;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* Hover effect with color and border animation */
+.social-icon li a:hover {
+  background-color: #333;
+  color: #fff;
+  border-color: #333;
+  transform: scale(1.1);
+}
+
+.navbar3-left {
+  display: flex;
+  align-items: center;     
+  gap: 20px;
+  /* color: #fff; */
+}
+
+.navbar3-left span {
+  display: flex;
+  align-items: center;     
+  font-size: 15px;
+}
+
+.navbar3-left svg {
+  margin-right: 6px;       
+  font-size: 18px; 
+   color: #171717;    ;    
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .navbar3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 12px;
+    column-gap: 20px;
+    padding: 15px 25px;
+  }
+
+  .navbar3-right,
+  .navbar3-left {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .social-icon {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .navbar3-left span {
+    font-size: 14px;
+  }
+
+  .navbar3-left > span:nth-child(2) {
+    display: inline-block;
+  }
+}
+
+/* -------- Mobile (≤767px) -------- */
+@media (max-width: 767px) {
+  .navbar3 {
+    display: none !important; 
+  }
+}

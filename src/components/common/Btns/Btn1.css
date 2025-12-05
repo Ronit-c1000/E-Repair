@@ -1,0 +1,90 @@
+/* .btn.btn-primary {
+  position: relative;
+  overflow: hidden;
+background: #FEDB5C;
+  color: #fff;
+  z-index: 1;
+  transition: color 0.3s;
+}
+
+.btn.btn-primary::before,
+.btn.btn-primary::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  left: 0;
+  z-index: -1;
+  background: #2AB97E;
+  color: #171717;
+  transition: transform 0.4s cubic-bezier(.4,0,.2,1);
+}
+
+.btn.btn-primary::before {
+  top: 0;
+  transform: translateX(-100%);
+}
+
+.btn.btn-primary::after {
+  bottom: 0;
+  transform: translateX(100%);
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus {
+  color: #171717;
+}
+
+.btn.btn-primary:hover::before {
+  transform: translateX(0);
+}
+.btn.btn-primary:hover::after {
+  transform: translateX(0);
+}
+
+
+.btn.btn-outline-primary {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  color: #171717;
+  border: 1.5px solid #adadad;
+  z-index: 1;
+  transition: color 0.3s;
+}
+
+.btn.btn-outline-primary::before,
+.btn.btn-outline-primary::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  left: 0;
+  z-index: -1;
+  background: #FEDB5C;
+  transition: transform 0.4s cubic-bezier(.4,0,.2,1);
+}
+
+.btn.btn-outline-primary::before {
+  top: 0;
+  transform: translateX(-100%);
+}
+
+.btn.btn-outline-primary::after {
+  bottom: 0;
+  transform: translateX(100%);
+}
+
+.btn.btn-outline-primary:hover,
+.btn.btn-outline-primary:focus {
+  color: #ffffff;
+  border-color: #adadad;
+  
+}
+
+.btn.btn-outline-primary:hover::before {
+  transform: translateX(0);
+}
+.btn.btn-outline-primary:hover::after {
+  transform: translateX(0);
+} */

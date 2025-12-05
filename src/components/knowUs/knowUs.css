@@ -1,0 +1,255 @@
+.img-knowus-left {
+  height: 650px;
+  min-height: 500px;
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  display: block;
+}
+
+.image2-wrapper {
+  margin-top: 65px;
+  padding-top: 60px;
+  position: relative;
+}
+
+.overlay-card {
+  position: absolute;
+  top: -40px;
+  left: -22%;
+  z-index: 2;
+  height: 110px;
+  width: 350px;
+  background-color: #2ab97e;
+  gap: 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.overlay-icon {
+  display: flex;
+  align-items: center;
+  font-size: 3rem;
+  color: #fff;
+  width: 100px;
+}
+
+.vertical-line {
+  display: inline-block;
+  width: 1px;
+  height: 55px;
+  background: rgba(255, 255, 255, 0.637);
+  margin: 0 10px;
+}
+
+.overlay-text {
+  color: #f4fbf9;
+  margin-bottom: 0;
+  padding-right: 40px;
+}
+
+.img-knowus-right {
+  max-height: 340px; 
+  width: 280px!important;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-top: 32px;
+}
+
+.subtitle {
+  color: #2ab97e;
+}
+
+.main-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-about {
+  background: #fedb5c;
+  color: #171717;
+}
+
+
+.shimmer-wrapper {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 15px; /* Optional: match your image */
+}
+
+.shimmer-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Shimmer line */
+.shimmer-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+}
+
+/* Animation on hover */
+.shimmer-wrapper:hover::before {
+  animation: shimmer 1.2s ease-out forwards;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -75%;
+  }
+  100% {
+    left: 125%;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .row.g-4 {
+    gap: 28px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .img-knowus-left {
+    height: 360px;
+    min-height: 280px;
+    width: 100%;
+    object-fit: cover;
+    padding:'auto'
+  }
+
+  .img-knowus-right {
+    height: 240px;
+    width: 100%;
+    max-width: 95%;
+    object-fit: cover;
+    margin-top: 16px;
+  }
+
+  .image2-wrapper {
+    margin-top: 30px;
+    padding-top: 30px;
+    margin-bottom: 24px;
+  }
+
+  .overlay-card {
+    position: static;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto 16px;
+    padding: 14px 18px;
+    height: auto;
+    background-color: #2ab97e;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    font-size: 0.95rem;
+  }
+
+  .overlay-icon {
+    font-size: 2rem;
+    width: 48px;
+  }
+
+  .vertical-line {
+    height: 40px;
+    margin: 0 6px;
+  }
+
+  .overlay-text {
+    padding-right: 8px;
+    font-size: 0.95rem;
+    line-height: 1.2;
+  }
+
+  .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .knowus-card {
+    padding: 20px 16px;
+  }
+}
+
+
+/*  MOBILE*/
+@media (max-width:600px) {
+  .img-knowus-left {
+    height: 480px;
+    min-height: 200px;
+    min-width: 350px;
+  }
+  .row.g-4 {
+    gap: 28px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .img-knowus-right {
+    height: 480px;
+    /* max-width: 100%; */
+    min-width: 350px;
+    margin-top: 12px;
+  }
+  .image2-wrapper{
+    margin-top: 0;
+    padding-top: 0;
+    position: relative;
+  }
+
+  .overlay-card {
+    width: 100%;
+    margin: 0 auto 10px;
+    /* justify-content: center; */
+    height: 80px;
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .overlay-icon {
+    font-size: 2.5rem;
+    width: 40px;
+  }
+
+  .vertical-line {
+    height: 30px;
+    margin: 0 6px;
+  }
+
+  .overlay-text {
+    font-size: 1rem;
+    padding-right: 10px;
+  }
+
+  .knowus-card {
+    padding: 12px;
+  }
+
+  .main-title {
+    font-size: 1.2rem;
+  }
+
+  .btn-about {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}

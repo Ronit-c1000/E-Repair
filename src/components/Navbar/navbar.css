@@ -1,0 +1,96 @@
+/* Give right padding */
+.navbar1-right {
+  padding-right: 15px;
+}
+
+/* Style the social icon list */
+.social-icons {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style each icon container */
+.social-icons li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  color: white;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* Hover effect with color and border animation */
+.social-icons li a:hover {
+  background-color: #333;
+  color: #fff;
+  border-color: #333;
+  transform: scale(1.1);
+}
+
+.navbar1-left {
+  display: flex;
+  align-items: center;   
+  gap: 20px;
+  color: #fff;
+}
+
+.navbar1-left span {
+  display: flex;
+  align-items: center;   
+  font-size: 15px;
+}
+
+.navbar1-left svg {
+  margin-right: 6px;     
+  font-size: 18px; 
+   color: #2AB97E;      
+}
+
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .navbar1 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 12px;
+    column-gap: 20px;
+    padding: 15px 25px;
+  }
+
+  .navbar1-left,
+  .navbar1-right {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .navbar1-left span {
+    font-size: 14px;
+    color: #fff;
+  }
+
+  .navbar1-right .social-icons {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .navbar1-right .social-icons li a {
+    font-size: 18px;
+  }
+}
+
+/* -------- Mobile (≤767px) -------- */
+@media (max-width: 767px) {
+  .navbar1 {
+    display: none !important; /* Fully hide navbar1 */
+  }
+}
